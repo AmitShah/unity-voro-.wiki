@@ -1,0 +1,1 @@
+run examples/random_points to output Vector3() for use in unity test
